@@ -33,31 +33,30 @@ En los filtros, `fc` es la frecuencia de corte y `f0` la frecuencia central. En 
 
 ## Requisitos
 
-- Java JDK 16 o superior.
+- **Java 16 o superior** para ejecutar el programa.
+- **JDK 16 o superior** solo si se quiere recompilar el código.
 - Windows para usar los scripts `.bat`. En otro sistema operativo se puede compilar y ejecutar manualmente.
 
 ## Cómo ejecutarlo
 
-El archivo `FrecuenciaCero.jar` no se versiona en este repositorio. Primero hay que generarlo:
-
-### Compilar
-
-Ejecutar `build.bat` o, desde una consola:
-
-```bat
-javac -encoding UTF-8 -d out FrecuenciaCero.java
-jar cfe FrecuenciaCero.jar FrecuenciaCero -C out .
-```
+El repositorio incluye `FrecuenciaCero.jar`, compilado con JDK 16 y listo para ejecutar.
 
 ### Ejecutar
-
-Con el JAR ya generado:
 
 ```bat
 java -jar FrecuenciaCero.jar
 ```
 
 También se puede ejecutar `run.bat`, que abre el programa con `javaw`.
+
+### Recompilar
+
+Si se modifica `FrecuenciaCero.java`, ejecutar `build.bat` o, desde una consola:
+
+```bat
+javac -encoding UTF-8 -d out FrecuenciaCero.java
+jar cfe FrecuenciaCero.jar FrecuenciaCero -C out .
+```
 
 ### IntelliJ IDEA
 
@@ -69,7 +68,8 @@ También se puede ejecutar `run.bat`, que abre el programa con `javaw`.
 
 ```text
 FrecuenciaCero.java   Código fuente completo
-build.bat             Compila y genera el JAR
+FrecuenciaCero.jar    Programa compilado, listo para ejecutar
+build.bat             Compila y regenera el JAR
 run.bat               Ejecuta el JAR
 README.md             Este documento
 LICENSE               Licencia del proyecto

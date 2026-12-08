@@ -6,8 +6,5 @@
 out/
 *.class
 
-# Ejecutable generado
-FrecuenciaCero.jar
-
 # Registros y temporales
 *.log
