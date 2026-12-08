@@ -1,0 +1,13 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Salida de compilación
+out/
+*.class
+
+# Ejecutable generado
+FrecuenciaCero.jar
+
+# Registros y temporales
+*.log
