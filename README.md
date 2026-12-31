@@ -2,6 +2,12 @@
 
 Aplicación de escritorio desarrollada en Java (Swing) para explorar y reconocer la respuesta en frecuencia de seis componentes eléctricos. La aplicación grafica la **ganancia en dB** y propone un quiz de seis preguntas para identificar cada componente a partir de la forma de su curva.
 
+## Vista de la aplicación
+
+![Frecuencia Cero mostrando el diagrama de ganancia del filtro pasa-bajos](captura.png)
+
+La ventana principal muestra el diagrama de ganancia (dB) del componente seleccionado y una explicación de su función de transferencia.
+
 ## Características
 
 - **Modo libre:** seis botones muestran la curva de un resistor, un capacitor, un inductor y tres filtros (pasa-bajos, pasa-altos y pasa-banda).
@@ -71,6 +77,7 @@ FrecuenciaCero.java   Código fuente completo
 FrecuenciaCero.jar    Programa compilado, listo para ejecutar
 build.bat             Compila y regenera el JAR
 run.bat               Ejecuta el JAR
+captura.png           Captura de pantalla de la aplicación
 README.md             Este documento
 LICENSE               Licencia del proyecto
 ```
