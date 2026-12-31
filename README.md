@@ -75,6 +75,11 @@ README.md             Este documento
 LICENSE               Licencia del proyecto
 ```
 
+## Autor
+
+**Franco Leonel Thurler** — Estudiante de Ingeniería en Software Comercial, Jala University.
+[GitHub](https://github.com/LeonelThurler) · [LinkedIn](https://linkedin.com/in/franco-leonel-thurler-ab5905361)
+
 ## Créditos y licencia
 
 El programa deriva de **BodeS**, de M. Williamsen, y conserva parte de su motor de evaluación de funciones de transferencia complejas y su eje logarítmico. La interfaz y el modo quiz fueron adaptados para este proyecto.
